@@ -1,0 +1,6 @@
+[
+  { "name": "feature lookup",         "baseline": 58, "curated": 6 },
+  { "name": "add endpoint",           "baseline": 44, "curated": 5 },
+  { "name": "impact analysis",        "baseline": 72, "curated": 8 },
+  { "name": "dependency resolution",  "baseline": 31, "curated": 4 }
+]

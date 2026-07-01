@@ -1,0 +1,10 @@
+context-cost
+Copyright 2026 Jaime de Lucas
+
+This product includes software developed by Jaime de Lucas.
+
+Licensed under the Apache License, Version 2.0. See the LICENSE file for the full terms.
+
+This repository contains only a public, safe portfolio component inspired by the Romeo project.
+The Romeo platform itself — including its ranking, context-selection, scanning, knowledge-scoring and
+benchmark internals — remains private and proprietary and is NOT included in this repository.
